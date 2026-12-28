@@ -65,12 +65,12 @@ h1 {
 }
 .intro { max-width: 46ch; font-size: clamp(1rem, 2vw, 1.15rem); color: #e0e9ff; line-height: 1.6; }
 .contact-links { margin-top: 1.05rem; }
+.contact-links a { display: inline-flex; align-items: center; gap: .45rem; }
+.contact-icon { width: 1rem; height: 1rem; flex: none; }
 .email-link {
-  display: inline-flex;
-  align-items: center;
   min-height: 2.75rem;
   max-width: 100%;
-  padding: .55rem .8rem;
+  padding: .55rem .65rem;
   border-radius: .45rem;
   background: #fff;
   color: var(--hero);
@@ -79,6 +79,7 @@ h1 {
   text-decoration: underline;
   text-underline-offset: .15em;
 }
+.email-link span { min-width: 0; }
 .email-link:hover { background: #e7eeff; }
 .profile-links {
   display: flex;
@@ -89,8 +90,6 @@ h1 {
   padding: 0;
 }
 .profile-links a {
-  display: inline-flex;
-  align-items: center;
   min-height: 2.75rem;
   color: #e0e9ff;
   font-weight: 650;
@@ -132,4 +131,8 @@ h3 { font-size: clamp(1.15rem, 2.1vw, 1.5rem); letter-spacing: -.026em; }
 
 @media (max-width: 34rem) {
   .detail-row { flex-direction: column; }
+}
+
+@media (max-width: 24rem) {
+  .email-link { font-size: .9375rem; }
 }

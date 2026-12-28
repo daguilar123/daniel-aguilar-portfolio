@@ -12,44 +12,32 @@
   <meta property="og:title" content="Daniel Aguilar | Software Engineer">
   <meta property="og:description" content="Software engineering experience, education, and contact links.">
   <meta property="og:url" content="https://daniel-aguilar.com/">
+  <meta property="og:image" content="https://daniel-aguilar.com/daniel-aguilar.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="532">
+  <meta property="og:image:alt" content="Portrait of Daniel Aguilar">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header shell">
-    <a class="wordmark" href="./" aria-label="Daniel Aguilar, home">
-      <span class="mark" aria-hidden="true">DA</span>
-      <span>Daniel Aguilar</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main" class="shell" tabindex="-1">
-    <section class="hero" aria-labelledby="name">
-      <div class="hero-content">
+<body>
+  <main class="page shell">
+    <header class="hero">
+      <div class="hero-heading">
         <p class="role">Software Engineer</p>
-        <h1 id="name">Daniel<br class="name-break"> Aguilar</h1>
+        <h1>Daniel Aguilar</h1>
+      </div>
+      <img class="portrait" src="./daniel-aguilar.jpg" alt="Portrait of Daniel Aguilar" width="800" height="532">
+      <div class="hero-details">
         <p class="intro">I build software across the stack, with a focus on backend systems, APIs, and the products they support.</p>
-        <div class="hero-actions">
-          <a class="button" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+        <div id="contact" class="contact-links">
+          <a class="email-link" href="mailto:daguilar3612@gmail.com">daguilar3612@gmail.com</a>
+          <ul class="profile-links" aria-label="Profiles">
+            <li><a href="https://www.linkedin.com/in/daguilar3/">LinkedIn</a></li>
+            <li><a href="https://github.com/daguilar123">GitHub</a></li>
+          </ul>
         </div>
-        <ul id="contact" class="profile-links" aria-label="Contact and profiles">
-          <li><a href="https://www.linkedin.com/in/daguilar3/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/daguilar123">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="mailto:daguilar3612@gmail.com">Email <span aria-hidden="true">↗</span></a></li>
-        </ul>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-large"></div>
-        <div class="orbit orbit-small"></div>
-        <span class="art-initials">DA</span>
-        <span class="art-point"></span>
-      </div>
-    </section>
+    </header>
 
     <section id="experience" class="content-section" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
@@ -75,10 +63,5 @@
     </section>
 
   </main>
-
-  <footer class="site-footer shell">
-    <span>Daniel Aguilar</span>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-  </footer>
 </body>
 </html>

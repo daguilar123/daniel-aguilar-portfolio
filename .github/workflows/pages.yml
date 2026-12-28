@@ -24,7 +24,7 @@ jobs:
       - name: Collect public assets
         run: |
           mkdir public-site
-          cp site/{index.html,404.html,styles.css,favicon.svg,robots.txt,sitemap.xml} public-site/
+          cp site/{index.html,404.html,styles.css,favicon.svg,daniel-aguilar.jpg,robots.txt,sitemap.xml} public-site/
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: public-site

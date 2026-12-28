@@ -33,17 +33,23 @@ a:focus-visible { outline: 3px solid #3268df; outline-offset: 4px; }
 }
 .hero-heading { grid-area: heading; }
 .hero-details { grid-area: details; min-width: 0; }
-.portrait {
+.portrait-frame {
   grid-area: portrait;
-  align-self: center;
+  place-self: center;
+  width: min(100%, 19rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 2px solid #a7c0ff80;
+  border-radius: 50%;
+  background: #50545d;
+}
+.portrait {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 1.16;
+  height: 100%;
   object-fit: cover;
-  object-position: center 30%;
-  border-radius: .65rem;
-  background: #50545d;
+  transform: scale(1.2);
+  transform-origin: center 12%;
 }
 .role, .organization {
   font-weight: 700;
@@ -118,10 +124,10 @@ h3 { font-size: clamp(1.15rem, 2.1vw, 1.5rem); letter-spacing: -.026em; }
     grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 20vw, 7rem);
     grid-template-areas: "heading portrait" "details details";
     align-items: center;
-    gap: .8rem 1rem;
+    gap: .8rem .65rem;
     padding: 1.15rem;
   }
-  .portrait { aspect-ratio: 1; }
+  .role { letter-spacing: .065em; }
 }
 
 @media (max-width: 34rem) {

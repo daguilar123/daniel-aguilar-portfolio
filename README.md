@@ -15,3 +15,7 @@ Protect `main` with a rule that requires a pull request, applies to administrato
 ## Hosting
 
 GitHub Pages deploys the public assets enumerated in `.github/workflows/pages.yml` from `main`. In **Settings → Pages**, choose **GitHub Actions** and set the custom domain to `daniel-aguilar.com`. Verify domain ownership in the GitHub account’s Pages settings and keep the verification TXT record at Porkbun. Verify HTTPS and the custom 404 once DNS has updated. To roll back, revert the change through a pull request on `main`.
+
+## Web analytics
+
+View visits and page views in **Cloudflare → Web Analytics → daniel-aguilar.com**. The homepage embeds the browser-side beacon for this hostname. The localhost preview's stricter security policy keeps preview visits out of the dashboard. To disable collection, remove the beacon script and its two Cloudflare permissions from the homepage’s Content Security Policy.

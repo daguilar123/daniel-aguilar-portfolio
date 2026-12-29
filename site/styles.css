@@ -107,6 +107,23 @@ h2 { font-size: clamp(1.65rem, 3.5vw, 2.35rem); line-height: 1.12; letter-spacin
   background: #fff;
 }
 .work-card .detail-copy { max-width: 67ch; }
+.project-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+.project-flow li {
+  padding: .75rem;
+  border-left: 2px solid var(--blue);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.project-flow strong { display: block; margin-bottom: .2rem; color: var(--ink); }
 .work-link {
   display: inline-flex;
   align-items: center;
@@ -154,6 +171,7 @@ h3 { font-size: clamp(1.15rem, 2.1vw, 1.5rem); letter-spacing: -.026em; }
 
 @media (max-width: 34rem) {
   .detail-row { flex-direction: column; }
+  .project-flow { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 24rem) {
